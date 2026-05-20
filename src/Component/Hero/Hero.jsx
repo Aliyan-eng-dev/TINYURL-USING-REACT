@@ -24,7 +24,7 @@ const Hero = () => {
 
       console.log("Sending request...");
 
-      const res = await axios.post("http://localhost:5050/save", {
+      const res = await axios.post("https://tinyurl-b-production.up.railway.app", {
         longUrl: longUrl,
         alias: alias,
       });
